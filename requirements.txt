@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+google-generativeai
+deep-translator
+SpeechRecognition
+PyAudio
+gTTS
+requests
+protobuf

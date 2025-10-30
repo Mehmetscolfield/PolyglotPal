@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.env
+*.sqlite3
+
+# VSCode
+.vscode/
+
+# Google Cloud Key
+polyglotpal-key.json
+
+# Streamlit cache
+.streamlit/
+
+# Temp audio
+*.mp3
